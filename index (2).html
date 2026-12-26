@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Root and Suit</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
+    <style>
+        .cover {
+            width: 100%;
+            height: 100vh;
+            background: url('https://www.greenhousecanada.com/wp-content/uploads/2021/03/GettyImages-1210620800-copy.jpg') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .cover h1 {
+            font-size: 3rem;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .plant-images {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .plant-images img {
+            max-width: 100%;
+            height: auto;
+            margin: 15px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <header>
+
+        <div class="logo">Root and Suit</div>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#description">Description</a></li>
+                <li><a href="#reminder">Plant Reminders</a></li>
+                <li><a href="#quiz">Green Capsule</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <!-- Hero Section -->
+
+    <section id="home" class="hero">
+
+        <h1>Welcome to Root and Suit</h1>
+
+        <p>Your plant care companion</p>
+
+        <button id="startQuizBtn">Take the Green Capsule</button>
+
+    </section>
+
+
+    <!-- Cover Section -->
+
+    <div class="cover">
+
+        <h1>Set Reminders and we will notify you</h1>
+
+    </div>
+
+
+    <!-- Description Section -->
+
+    <section id="description">
+
+        <h2>About Root and Suit</h2>
+
+        <p>
+            Root and Suit, your personal gardening assistant, aims to enhance and improve your overall gardening experience.
+            We provide features like plant care tips, seasonal gardening guides, pest control advice, and personalized
+            recommendations based on location and climate.
+        </p>
+
+        <p>
+            Root and Suit is designed to help you keep track of all your gardening tasks, with recurring reminders and
+            notifications for watering, fertilizing, and general plant care. Additionally, we offer a community where
+            gardeners can share experiences and advice to grow together.
+        </p>
+
+        <p>
+            Whether you're a seasoned gardener or just getting started, Root and Suit is here to unlock your full
+            potential as a gardener. With personalized tips and advice, we’re committed to helping you grow a thriving
+            garden all year round!
+        </p>
+
+        <button id="startReminderBtn">Set Plant Reminders</button>
+
+        <button id="startQuizBtn">Take the Green Capsule Quiz</button>
+
+    </section>
+
+
+    <!-- Plant Reminder Section -->
+
+    <section id="reminder">
+
+        <h2>Plant Care Reminders</h2>
+
+        <form id="reminderForm">
+
+            <label for="plantName">Plant Name:</label>
+
+            <input
+                type="text"
+                id="plantName"
+                placeholder="Enter your plant's name"
+                required
+            >
+
+            <label for="wateringFreq">Watering Frequency (days):</label>
+
+            <input
+                type="number"
+                id="wateringFreq"
+                placeholder="How often to water"
+                min="1"
+                required
+            >
+
+            <label for="fertilizingFreq">Fertilizing Frequency (days):</label>
+
+            <input
+                type="number"
+                id="fertilizingFreq"
+                placeholder="How often to fertilize"
+                min="1"
+                required
+            >
+
+            <button type="submit">Set Reminder</button>
+
+        </form>
+
+        <div id="reminderOutput"></div>
+
+    </section>
+
+
+    <!-- Green Capsule Quiz Section -->
+
+    <section id="quiz">
+
+        <h2>Green Capsule</h2>
+
+        <div id="quizContainer">
+
+            <p id="quizQuestion">
+                Snapdragon flowers resemble a dragon, and if you squeeze the sides,
+                the dragon's mouth will appear to open and close.
+            </p>
+
+            <div id="quizOptions"></div>
+
+            <div id="answerFeedback"></div>
+
+            <button id="nextQuestionBtn">Next Question</button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Plant Images -->
+
+    <div class="plant-images">
+
+        <img
+            src="https://growyourflowers.com/wp-content/uploads/2024/06/Dragons-mouth-cropped-resized.jpg"
+            alt="Snapdragon flowers"
+            width="500"
+        >
+
+        <img
+            src="https://img.freepik.com/premium-photo/photo-snapdragon-flowers-resembling-dragon-mouths_1113569-15831.jpg"
+            alt="Beautiful snapdragon flowers"
+            width="500"
+        >
+
+    </div>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>© 2025 Root and Suit - Your Plant Care Partner</p>
+
+    </footer>
+
+</body>
+
+</html>
+
+
+
+

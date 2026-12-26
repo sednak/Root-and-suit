@@ -1,0 +1,232 @@
+/* General Styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f7f7f7;
+  color: #333;
+}
+
+header {
+  background-color: #4CAF50;
+  padding: 20px;
+  text-align: center;
+}
+
+header .logo {
+  font-size: 2em;
+  font-weight: bold;
+  color: white;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 1.2em;
+}
+
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #8BC34A;
+  color: white;
+}
+
+#reminder, #quiz {
+  padding: 40px;
+  background-color: white;
+  margin: 20px 0;
+}
+
+form input {
+  padding: 10px;
+  margin: 10px 0;
+  width: 100%;
+  max-width: 300px;
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #4CAF50;
+  color: white;
+}
+/* General Styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f7f7f7;
+  color: #333;
+}
+
+header {
+  background-color: #4CAF50;
+  padding: 20px;
+  text-align: center;
+}
+
+header .logo {
+  font-size: 2em;
+  font-weight: bold;
+  color: white;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 1.2em;
+}
+
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #8BC34A;
+  color: white;
+}
+
+#description {
+  padding: 40px;
+  background-color: white;
+  margin: 20px 0;
+  text-align: center;
+}
+
+#description h2 {
+  margin-bottom: 20px;
+}
+
+#reminder, #quiz {
+  padding: 40px;
+  background-color: white;
+  margin: 20px 0;
+}
+
+form input {
+  padding: 10px;
+  margin: 10px 0;
+  width: 100%;
+  max-width: 300px;
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #4CAF50;
+  color: white;
+}
+#answerFeedback {
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#answerFeedback.correct {
+    color: green;
+}
+
+#answerFeedback.incorrect {
+    color: red;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+#description {
+    display: block;
+    scroll-margin-top: 20px;
+}
+
+/* Plant Reminder Form Alignment */
+
+#reminder {
+    padding: 40px;
+    background: white;
+    margin: 20px 0;
+    text-align: center;
+}
+
+#reminder h2 {
+    margin-bottom: 20px;
+}
+
+#reminderForm {
+    text-align: center;
+}
+
+#reminderForm label {
+    display: block;
+    margin: 15px auto 5px;
+}
+
+#reminderForm input {
+    display: block;
+    padding: 10px;
+    margin: 10px auto;
+    width: 100%;
+    max-width: 300px;
+    box-sizing: border-box;
+}
+
+#reminderForm button {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+#reminderForm button:hover {
+    background: #45a049;
+}
+
+#reminderOutput {
+    margin-top: 20px;
+    text-align: center;
+}
