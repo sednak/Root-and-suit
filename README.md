@@ -38,19 +38,18 @@ The website provides plant care information, watering and fertilizing reminders,
 - JavaScript – Interactive features and reminder functionality
 - Browser Notification API – Plant care notifications
 - 
-##🚀 Live Website
-Root and Suit: https://rootandsuit123.tiiny.site
+## 🚀 Live Website
 
-##🔔 Notification Information
-The website uses the browser Notification API to display plant care reminders.
+**Root and Suit:** https://rootandsuit123.tiiny.site
 
-Users must allow notifications in their browser settings.
+## 🔔 Notification Information
 
-Note: Scheduled reminders currently work while the website remains open and its JavaScript is running. Notifications after closing the website or browser are not currently supported.
-The main objective of Root and Suit is to encourage better gardening habits by making plant care easier through digital reminders, gardening information, and interactive learning.
+**The website uses the browser Notification API to display plant care reminders.**
 
+**Users must allow notifications in their browser settings.**
 
-##🎯 Project Objective
-The main objective of Root and Suit is to encourage better gardening habits by making plant care easier through digital reminders, gardening information, and interactive learning.
+**Note:** Scheduled reminders currently work while the website remains open and its JavaScript is running. Notifications after closing the website or browser are not currently supported.
 
+## 🎯 Project Objective
 
+**The main objective of Root and Suit is to encourage better gardening habits by making plant care easier through digital reminders, gardening information, and interactive learning.**
